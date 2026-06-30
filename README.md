@@ -22,5 +22,7 @@ Funcionalidad de los scripts:
     Calcula la eficiencia y multiplicidad a partir de los datos creados con clusterizatcion.C
 
   - plots_python.py:
+    Realiza un par de gráficas con matplotlib.
 
   - plot_histograms.C:
+    Grafica los histogramas que han sido creados durante el proceso (seleccion_genera.C, noise_vs_cosmic.C, clusterizacion.C)
